@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pondok Pesantren Mahasiswa Bina Tauhid</title>
+    <link rel="stylesheet" href="Utama.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">  <!-- Font Awesome -->
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<body>
+    <header id="navbar" class="transparent">
+        <div class="container">
+            <div class="logo">
+                <img src="Gambar/Pp Mabit.png" alt="Logo Universitas Djuanda">
+                PONPES MAHASISWA BINA TAUHID
+            </div>
+            
+            <!-- Hamburger Menu -->
+            <div class="burger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#"><i class="fas fa-home"></i> Beranda</a>
+                        <ul class="submenu">
+                            <li><a href="Fakultas.html"><i class="fas fa-university"></i> Fakultas</a></li>
+                            <li><a href="Kementrian.html"><i class="fas fa-graduation-cap"></i> Kampus Merdeka</a></li>
+                            <li><a href="Puskentri.html"><i class="fas fa-clinic-medical"></i> Puskentri</a></li>
+                            <li><a href="alumni.html"><i class="fas fa-users"></i> Alumni</a></li>
+                            <li><a href="#"><i class="fas fa-globe"></i> 21 NKT</a></li>
+                            <li><a href="Ota.html"><i class="fas fa-hand-holding-heart"></i> Program OTA</a></li>
+                            <li><a href="Ormawa.html"><i class="fas fa-sitemap"></i> Ormawa</a></li>
+                            <li><a href="#"><i class="fas fa-users-cog"></i> UKM</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Pendaftaran.html"><i class="fas fa-edit"></i> Pendaftaran</a></li>
+                    <li>
+                        <a href="#"><i class="fas fa-trophy"></i> Prestasi</a>
+                        <ul class="submenu">
+                            <li><a href="Prestasi Akademik.html"><i class="fas fa-book"></i> Akademik</a></li>
+                            <li><a href="Prestasi Non Akademik.html"><i class="fas fa-lightbulb"></i> Non Akademik</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#"><i class="fas fa-user-graduate"></i> Dasboard Santri</a></li>
+                    <li>
+                        <a href=""><i class="fas fa-newspaper"></i> Berita dan Pengumuman</a>
+                        <ul class="submenu">
+                            <li><a href="#"><i class="fas fa-comment-dots"></i> Opini</a></li>
+                            <li><a href="Pengumuman.html"><i class="fas fa-bullhorn"></i> Pengumuman</a></li>
+                            <li><a href="#"><i class="fas fa-video"></i> Video</a></li>
+                            <li><a href="Berita.html"><i class="fas fa-rss"></i> Berita</a></li>
+                            <li><a href="#"><i class="fas fa-file-alt"></i> Artikel</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-info-circle"></i> Tentang PKD</a>
+                        <ul class="submenu">
+                            <li><a href="Sejarah.html"><i class="fas fa-history"></i> Sejarah</a></li>
+                            <li><a href="Mars.html"><i class="fas fa-music"></i> Mars PP Mabit</a></li>
+                            <li><a href="VM.html"><i class="fas fa-eye"></i> Visi dan Misi</a></li>
+                            <li><a href="Fasilitas.html"><i class="fas fa-building"></i> Fasilitas</a></li>
+                            <li><a href="Logo.html"><i class="fas fa-palette"></i> Makna Logo</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   <section class="hero-slider">
+  <div class="hero-slide active" style="background-image: url('Gambar/PKD 1.jpg');">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Selamat Datang di Ponpes Mahasiswa Bina Tauhid</h1>
+      <p>Membentuk generasi berilmu dan berakhlak mulia</p>
+      <a href="Pendaftaran/Pendaftaran.html" class="btn-cta">Daftar Sekarang</a>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image: url('Gambar/PKD 2.jpg');">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Kehidupan Islami & Modern</h1>
+      <p>Lingkungan asri untuk belajar & beribadah</p>
+      <a href="#profil" class="btn-cta">Lihat Profil</a>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image: url('Gambar/PKD 3.jpg');">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Pembinaan Santri 24 Jam</h1>
+      <p>Dibimbing langsung oleh para asatidz berpengalaman</p>
+      <a href="#program" class="btn-cta">Lihat Program</a>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image: url('Gambar/PKD 4.jpg');">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Kampus Bertauhid</h1>
+      <p>“Menggenggam Dunia, Meraih Akhirat”</p>
+      <a href="#kontak" class="btn-cta">Hubungi Kami</a>
+    </div>
+  </div>
+
+  <!-- Navigasi -->
+  <button class="nav prev">&#10094;</button>
+  <button class="nav next">&#10095;</button>
+  <div class="dots"></div>
+</section>
+
+    
+   <section class="content">
+  <div class="info">
+    <div class="info-text">
+      <h2>Why PP Mabit?</h2>
+      <p>PP Mabit hadir sebagai lembaga pendidikan mahasiswa berbasis pondok pesantren yang menggabungkan tradisi keilmuan klasik dengan pendekatan modern. Santri mendapatkan bimbingan spiritual sekaligus akademik, sehingga lahir generasi cerdas, berakhlak, dan berdaya saing global.</p>
+    </div>
+    <div class="info-img">
+      <img src="Gambar/Unida 1.jpg" alt="Why Mabit">
+    </div>
+  </div>
+
+  <div class="info reverse">
+    <div class="info-text">
+      <h2>Program & Faculties</h2>
+      <p>Kami memiliki berbagai program unggulan dengan fakultas yang berkompeten, mulai dari pendidikan agama, sains, teknologi, hingga manajemen. Semua program dirancang agar relevan dengan perkembangan zaman, tanpa meninggalkan nilai-nilai Islam.</p>
+    </div>
+    <div class="info-img">
+      <img src="Gambar/Unida 2.jpg" alt="Faculties">
+    </div>
+  </div>
+
+  <div class="info">
+    <div class="info-text">
+      <h2>Campus Life</h2>
+      <p>Kehidupan kampus di PP Mabit dirancang untuk menumbuhkan kreativitas, kepemimpinan, dan ukhuwah Islamiyah. Santri aktif dalam organisasi, kajian, hingga kegiatan sosial kemasyarakatan.</p>
+    </div>
+    <div class="info-img">
+      <img src="Gambar/Unida 3.webp" alt="Campus Life">
+    </div>
+  </div>
+</section>
+
+    <section class="media-news">
+  <!-- Video Section -->
+  <div class="media">
+    <h2>🎥 Video Kampus</h2>
+    <div class="video-card">
+      <div class="glow"></div>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/Na_-dtEGGlE?autoplay=1&loop=1&playlist=Na_-dtEGGlE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- News Section -->
+  <div class="news">
+    <h2>📰 Berita Terbaru</h2>
+    <div class="news-list">
+      <div class="news-item">
+        <img src="Gambar/Unida 3.webp" alt="Berita 1">
+        <div class="news-text">
+          <h3>Judul berita pertama yang menarik dan informatif</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae ligula at nisi bibendum.</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <img src="Gambar/PKD 3.jpg" alt="Berita 2">
+        <div class="news-text">
+          <h3>Judul berita kedua dengan informasi penting</h3>
+          <p>Quisque facilisis, neque nec volutpat sodales, metus elit commodo lorem, vel faucibus nulla orci eu risus.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- ================================
+   PROVINSI SLIDER SECTION
+================================ -->
+<section class="provinsi-slider">
+  <h2>🌍 Daerah Asal Mahasantri</h2>
+  <div class="slider-container">
+    <div class="slider">
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Jawa Barat.png" alt="Jawa Barat">
+        <p>Jawa Barat</p>
+        <a href="Jabar.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Jawa Tengah.png" alt="Jawa Tengah">
+        <p>Jawa Tengah</p>
+        <a href="Jateng.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Jawa Timur.png" alt="Jawa Timur">
+        <p>Jawa Timur</p>
+        <a href="Jatim.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Sumatera Barat.png" alt="Sumatera Barat">
+        <p>Sumatera Barat</p>
+        <a href="Sumaterabarat.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Sumatera Utara.png" alt="Sumatera Utara">
+        <p>Sumatera Utara</p>
+        <a href="Sumut.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/DKI Jakarta.png" alt="DKI Jakarta">
+        <p>DKI Jakarta</p>
+        <a href="Jakarta.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Riau.png" alt="Riau">
+        <p>Riau</p>
+        <a href="Riau.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Banten.png" alt="Banten">
+        <p>Banten</p>
+        <a href="Banten.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+      <div class="provinsi-card">
+        <img src="Gambar/Provinsi/Jambi.png" alt="Jambi">
+        <p>Jambi</p>
+        <a href="Jambi.html" class="module-btn">Pelajari Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+  <button class="prev" onclick="slidePrev()">&#10094;</button>
+  <button class="next" onclick="slideNext()">&#10095;</button>
+</section>
+
+    <section class="apps-modules">
+        <h2>Aplikasi dan Modul</h2>
+        <div class="modules-container">
+            <div class="module-card">
+                <img src="Gambar/Aplikasi/Asrama Bank.png" alt="Asrama Bank">
+                <h3>Asrama Bank</h3>
+                <p>Tempat pembayaran iuran asrama dan kebutuhan pondok .</p>
+                <a href="Iuran.html" class="module-btn">Pelajari Selengkapnya</a>
+            </div>
+            <div class="module-card">
+                <img src="Gambar/Aplikasi/Smart Tahfidz.png" alt="Smart Hafidz">
+                <h3>Smart Tahfidz</h3>
+                <p>Tempat Pendataan Hafalan Santri PP Mabit.</p>
+                <a href="halaman-modul.html" class="module-btn">Pelajari Selengkapnya</a>
+            </div>
+            <div class="module-card">
+                <img src="Gambar/Aplikasi/Puskentri.png" alt="Puskentri">
+                <h3>Puskentri</h3>
+                <p>Tempat Kesehatan santri PP Mabit.</p>
+                <a href="Puskentri.html" class="module-btn">Pelajari Selengkapnya</a>
+            </div>
+            <div class="module-card">
+                <img src="Gambar/Aplikasi/Data Santri.png" alt="Database Santri">
+                <h3>Aplikasi Data Santri</h3>
+                <p>Tempat Pendataan Santri PP Mabit.</p>
+                <a href="Dasboard.html" class="module-btn">Pelajari Selengkapnya</a>
+            </div>
+        </div>
+    </section>
+    </section>
+        <!-- Section Sambutan Rektor -->
+<section class="sambutan-rektor">
+  <div class="rektor-container">
+    
+    <!-- Foto Rektor -->
+    <div class="rektor-foto">
+      <img src="Gambar/Chansellor.jpeg" alt="Foto Rektor" class="rektor-img">
+      <div class="rektor-info">
+        <h3>Prof. Dr. H. Martin Roestamy, S.H., M.H.</h3>
+        <p>Chansellor Unida & Pembina PP Mabit</p>
+      </div>
+    </div>
+
+    <!-- Teks Sambutan -->
+    <div class="rektor-teks">
+      <h2>Sambutan Chansellor</h2>
+      <p>
+        Selamat datang di Universitas Djuanda. Kami berkomitmen untuk memberikan pendidikan terbaik 
+        dan mendukung pengembangan potensi setiap mahasiswa. 
+        Mari bersama-sama menciptakan masa depan yang cerah.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Tombol toggle chat -->
+<button id="chatToggleButton" onclick="toggleChatbox()">💬</button>
+
+<!-- Chatbox container -->
+<div id="chatboxContainer">
+    <div id="chatHeader">
+        <span>Pondok Pesantren Chat</span>
+        <button onclick="closeChatbox()" style="float: right; background: none; border: none; color: white; font-size: 20px;">&times;</button>
+    </div>
+    <div id="chatboxBody"></div>
+    <div style="padding: 10px; display: flex; gap: 5px;">
+        <input type="text" id="userInput" placeholder="Ketik pesan..." />
+        <button id="sendButton" onclick="sendMessage()">Kirim</button>
+    </div>
+</div>
+</section>
+
+<!-- ✅ Section Sambutan Pembina -->
+<section class="sambutan-pembina">
+  <h2>Sambutan Para Pembina</h2>
+  <div class="pembina-container">
+
+    <div class="pembina-card">
+      <img src="Gambar/Pembina1.jpg" alt="Pembina 1">
+      <h3>Ustadz Ahmad</h3>
+      <p>Pembina Utama</p>
+      <span>“Membimbing santri menuju ilmu & akhlak mulia.”</span>
+    </div>
+
+    <div class="pembina-card">
+      <img src="Gambar/Pembina2.jpg" alt="Pembina 2">
+      <h3>Ustadzah Fatimah</h3>
+      <p>Pembina Akhwat</p>
+      <span>“Menanamkan nilai tauhid & akhlak bagi mahasiswi.”</span>
+    </div>
+
+    <div class="pembina-card">
+      <img src="Gambar/Pembina3.jpg" alt="Pembina 3">
+      <h3>Ustadz Rahman</h3>
+      <p>Pembina Akademik</p>
+      <span>“Mengarahkan santri agar unggul dalam akademik & agama.”</span>
+    </div>
+
+    <div class="pembina-card">
+      <img src="Gambar/Pembina4.jpg" alt="Pembina 4">
+      <h3>Ustadzah Nur</h3>
+      <p>Pembina Tahfidz</p>
+      <span>“Membimbing hafalan Al-Qur’an dari dasar hingga mahir.”</span>
+    </div>
+
+  </div>
+</section>
+<!-- ✅ End Section Sambutan Pembina -->
+
+    <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-logo">
+            <a href="https://www.unida.ac.id/" target="_blank">
+                <img src="Gambar/LOGO-UNIDA-BERTAUHID-removebg-preview.png" alt="Universitas Djuanda">
+            </a>
+            <p class="motto">Menggenggam Dunia, Meraih Akhirat</p>
+        </div>
+
+        <div class="footer-info">
+            <h3>Kampus Bertauhid</h3>
+            <p>Universitas Djuanda</p>
+            <p>Jawa Barat 16424, Indonesia</p>
+            <p>📧 <a href="mailto:sipp@ui.ac.id">sipp@ui.ac.id</a> / 
+               <a href="mailto:humas-ui@ui.ac.id">humas-ui@ui.ac.id</a></p>
+            <p>📞 021-1500002 / +62 815 15000002</p>
+            <p>💬 <a href="#">WhatsApp</a></p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-maps">
+    <h3>📍 Lokasi Kampus</h3>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.794035414805!2d106.8472016!3d-6.6545785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c95387c8d3eb%3A0x941f12ea770a2c9e!2sUniversitas%20Djuanda!5e0!3m2!1sid!2sid!4v169..." 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+
+    <script src="Utama.js"></script>
+</body>
+</html>
